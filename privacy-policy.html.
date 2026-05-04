@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanDroid - Privacy Policy</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; }
+        h1, h2, h3 { color: #1565FF; }
+        p { margin-bottom: 15px; }
+        ul { margin-bottom: 15px; }
+        .last-updated { font-size: 0.9em; color: #666; margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+
+    <h1>CleanDroid - Privacy Policy</h1>
+    <p class="last-updated"><strong>Last updated:</strong> May 4, 2024</p>
+
+    <p>Welcome to CleanDroid ("we," "our," or "the App"). We are committed to protecting your privacy. This Privacy Policy explains how we handle information when you use our mobile application.</p>
+
+    <h2>1. Information We Collect</h2>
+    <p><strong>We do not collect, store, or transmit any personal data.</strong> CleanDroid is designed to operate entirely on your device.</p>
+    <ul>
+        <li><strong>Local App Data:</strong> We save your cleaning streak data locally on your device using Android Secure Storage (DataStore). This data never leaves your phone and is not accessible to us.</li>
+        <li><strong>Media Files:</strong> When you scan for files, the App reads file names, sizes, and paths to display them to you. We do not copy, upload, or transmit your actual photos, videos, or audio files to any server.</li>
+    </ul>
+
+    <h2>2. Third-Party Services</h2>
+    <p>We use third-party services that may collect information used to identify you. Specifically:</p>
+    
+    <h3>Google AdMob</h3>
+    <p>We use Google AdMob to display advertisements within the App. Google AdMob may collect certain device information (such as Advertising ID, IP address, and device model) to serve personalized ads. For more information on how Google uses your data, please visit <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+    <p><strong>Opt-Out:</strong> You can opt out of personalized advertising by adjusting your phone's settings (Settings > Google > Ads > Delete advertising ID) or by visiting <a href="https://www.google.com/settings/ads">Google Ads Settings</a>.</p>
+
+    <h2>3. Permissions We Request</h2>
+    <p>To function properly, the App requests the following permissions:</p>
+    <ul>
+        <li><strong>Media Access (Photos/Videos/Audio):</strong> Required to scan for duplicate, large, or old files so you can choose to delete them.</li>
+        <li><strong>Notifications:</strong> Required to send you optional weekly storage status alerts.</li>
+        <li><strong>Ignore Battery Optimizations:</strong> Requested so background weekly scans work reliably without being killed by the Android system.</li>
+    </ul>
+
+    <h2>4. Data Deletion</h2>
+    <p>Since we do not store your data on our servers, you can delete all App-related data at any time by simply uninstalling the App from your device. To manage AdMob data, please use the Google Ads Settings link above.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>CleanDroid is designed for a general audience and does not knowingly collect personal information from children.</p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last updated" date.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at: <strong>supportbreakouttrade@gmail.com</strong></p>
+
+</body>
+</html>
